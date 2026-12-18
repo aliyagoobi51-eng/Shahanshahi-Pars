@@ -27,7 +27,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -q ShahanshahiParsAndroidProject.zip -d .
+        run: unzip -q "ShahanshahiParsAndroidProject(1).zip" -d .
 
       - name: Build APK
         run: gradle -p ShahanshahiParsAndroid :app:assembleDebug
